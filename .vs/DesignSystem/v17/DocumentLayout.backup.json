@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ask\\source\\repos\\DesignSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|c:\\users\\ask\\source\\repos\\designsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|c:\\users\\ask\\source\\repos\\designsystem\\style.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|solutionrelative:style.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|c:\\users\\ask\\source\\repos\\designsystem\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|solutionrelative:layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|c:\\users\\ask\\source\\repos\\designsystem\\designobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|solutionrelative:designobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|c:\\users\\ask\\source\\repos\\designsystem\\prototypestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|solutionrelative:prototypestorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|c:\\users\\ask\\source\\repos\\designsystem\\interaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|solutionrelative:interaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|c:\\users\\ask\\source\\repos\\designsystem\\effect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|solutionrelative:effect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|c:\\users\\ask\\source\\repos\\designsystem\\iprototype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CB28C91-5E0D-47E8-86CE-DC25D29D5BA2}|DesignSystem.csproj|solutionrelative:iprototype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PrototypeStorage.cs",
+              "DocumentMoniker": "C:\\Users\\ask\\source\\repos\\DesignSystem\\PrototypeStorage.cs",
+              "RelativeDocumentMoniker": "PrototypeStorage.cs",
+              "ToolTip": "C:\\Users\\ask\\source\\repos\\DesignSystem\\PrototypeStorage.cs",
+              "RelativeToolTip": "PrototypeStorage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:20:16.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DesignObject.cs",
+              "DocumentMoniker": "C:\\Users\\ask\\source\\repos\\DesignSystem\\DesignObject.cs",
+              "RelativeDocumentMoniker": "DesignObject.cs",
+              "ToolTip": "C:\\Users\\ask\\source\\repos\\DesignSystem\\DesignObject.cs",
+              "RelativeToolTip": "DesignObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:20:02.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Layer.cs",
+              "DocumentMoniker": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Layer.cs",
+              "RelativeDocumentMoniker": "Layer.cs",
+              "ToolTip": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Layer.cs",
+              "RelativeToolTip": "Layer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:19:45.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Interaction.cs",
+              "DocumentMoniker": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Interaction.cs",
+              "RelativeDocumentMoniker": "Interaction.cs",
+              "ToolTip": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Interaction.cs",
+              "RelativeToolTip": "Interaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:19:28.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Effect.cs",
+              "DocumentMoniker": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Effect.cs",
+              "RelativeDocumentMoniker": "Effect.cs",
+              "ToolTip": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Effect.cs",
+              "RelativeToolTip": "Effect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:19:12.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Style.cs",
+              "DocumentMoniker": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Style.cs",
+              "RelativeDocumentMoniker": "Style.cs",
+              "ToolTip": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Style.cs",
+              "RelativeToolTip": "Style.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:18:55.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPrototype.cs",
+              "DocumentMoniker": "C:\\Users\\ask\\source\\repos\\DesignSystem\\IPrototype.cs",
+              "RelativeDocumentMoniker": "IPrototype.cs",
+              "ToolTip": "C:\\Users\\ask\\source\\repos\\DesignSystem\\IPrototype.cs",
+              "RelativeToolTip": "IPrototype.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:18:36.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ask\\source\\repos\\DesignSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:00:25.835Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

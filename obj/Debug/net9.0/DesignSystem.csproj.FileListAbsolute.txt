@@ -1,0 +1,14 @@
+C:\Users\ask\source\repos\DesignSystem\bin\Debug\net9.0\DesignSystem.exe
+C:\Users\ask\source\repos\DesignSystem\bin\Debug\net9.0\DesignSystem.deps.json
+C:\Users\ask\source\repos\DesignSystem\bin\Debug\net9.0\DesignSystem.runtimeconfig.json
+C:\Users\ask\source\repos\DesignSystem\bin\Debug\net9.0\DesignSystem.dll
+C:\Users\ask\source\repos\DesignSystem\bin\Debug\net9.0\DesignSystem.pdb
+C:\Users\ask\source\repos\DesignSystem\obj\Debug\net9.0\DesignSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ask\source\repos\DesignSystem\obj\Debug\net9.0\DesignSystem.AssemblyInfoInputs.cache
+C:\Users\ask\source\repos\DesignSystem\obj\Debug\net9.0\DesignSystem.AssemblyInfo.cs
+C:\Users\ask\source\repos\DesignSystem\obj\Debug\net9.0\DesignSystem.csproj.CoreCompileInputs.cache
+C:\Users\ask\source\repos\DesignSystem\obj\Debug\net9.0\DesignSystem.dll
+C:\Users\ask\source\repos\DesignSystem\obj\Debug\net9.0\refint\DesignSystem.dll
+C:\Users\ask\source\repos\DesignSystem\obj\Debug\net9.0\DesignSystem.pdb
+C:\Users\ask\source\repos\DesignSystem\obj\Debug\net9.0\DesignSystem.genruntimeconfig.cache
+C:\Users\ask\source\repos\DesignSystem\obj\Debug\net9.0\ref\DesignSystem.dll
